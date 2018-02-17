@@ -6,9 +6,9 @@ A matrix represents the position, orientation, scale, and shear of a transform. 
 
 ## Plugin Contents
 ### Nodes
-- [matrixToEuler](https://github.com/yantor3d/angularNodes/wiki/Matrix-To-Euler)
-- [matrixToPosition](https://github.com/yantor3d/angularNodes/wiki/Matrix-To-Position)
-- [matrixToQuaternion](https://github.com/yantor3d/angularNodes/wiki/Matrix-To-Quaternion)
-- [matrixToRows](https://github.com/yantor3d/angularNodes/wiki/Matrix-To-Rows)
-- [matrixToScale](https://github.com/yantor3d/angularNodes/wiki/Matrix-To-Scale)
-- [matrixToShear](https://github.com/yantor3d/angularNodes/wiki/Matrix-To-Shear)
+- [matrixToEuler](https://github.com/yantor3d/matrixComponents/wiki/Matrix-To-Euler)
+- [matrixToPosition](https://github.com/yantor3d/matrixComponents/wiki/Matrix-To-Position)
+- [matrixToQuaternion](https://github.com/yantor3d/matrixComponents/wiki/Matrix-To-Quaternion)
+- [matrixToRows](https://github.com/yantor3d/matrixComponents/wiki/Matrix-To-Rows)
+- [matrixToScale](https://github.com/yantor3d/matrixComponents/wiki/Matrix-To-Scale)
+- [matrixToShear](https://github.com/yantor3d/matrixComponents/wiki/Matrix-To-Shear)
